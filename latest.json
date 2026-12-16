@@ -1,0 +1,8 @@
+{
+  "mac": {
+    "version": "1.2",
+    "url": "https://github.com/shinbukaiyu/everywhere-releases/releases/download/mac-v1.2/Everywhere-1.2.dmg",
+    "sha256": "0bba256686cacb076c7ab808c235021d334133e5399b93ba616ba8b65361c86f",
+    "notes": "- Tìm file PSD bằng hình: thả ảnh vào là ra PSD gốc; chọn PSD / Video / Ảnh để chỉ xem một loại.\n- Tìm được PSD và ảnh chỉ có trên OneDrive, không phải tải về.\n- Phóng to / thu nhỏ ảnh kết quả: thanh trượt, ⌘ + lăn chuột, chụm hai ngón, hoặc ⌘+ / ⌘−.\n- Lọc kết quả hình nhanh hơn nhiều, trước đây có lúc bị treo vài giây.\n- Tự cập nhật: từ bản này app tự báo khi có bản mới, bấm một nút là xong."
+  }
+}
